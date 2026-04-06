@@ -1,8 +1,7 @@
 import socket
-
 from flask import Flask, jsonify
 
-app = Flask(_name_)
+app = Flask(__name__)
 
 @app.route('/')
 def index():
@@ -11,5 +10,5 @@ def index():
         "status": "ok"
     })
 
-if _name_ == '_main_':
-    app.run(host='0.0.0.0', port=5000)   
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000)
